@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Rislaniel | Responsive Portfolio</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="modal.css">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<nav class="navbar">
+			<div class="logo">Rislaniel</div>
+			<ul class="nav-links">
+				<li><a href="#home">Home</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+			<div class="menu-toggle" id="menu-toggle">
+				<span></span><span></span><span></span>
+			</div>
+		</nav>
+	</header>
+	<main>
+		<section id="home" class="section hero-section">
+			<div class="hero-content">
+				   <h1 class="fade-in">Hi, I'm <span style="display:inline-flex;align-items:center;gap:0.5em;">
+					   Rislaniel
+					   <img src="bd8324c2-d13e-45dd-8570-ac00dda4625d.jpg" alt="Rislaniel 2" style="width:48px;height:48px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.15);vertical-align:middle;object-fit:cover;">
+					   <img src="81ad8229-64d1-4fc7-aa05-ebc006cd1a89.jpg" alt="Rislaniel" style="width:48px;height:48px;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.15);vertical-align:middle;object-fit:cover;">
+				   </span></h1>
+				<p class="fade-in delay-1">Creative Web Developer & Designer</p>
+				<a href="#projects" class="btn fade-in delay-2">View My Work</a>
+			</div>
+			<div class="hero-bg"></div>
+		</section>
+		<section id="about" class="section about-section">
+			<h2 class="section-title slide-up">About Me</h2>
+			<div class="about-content slide-up delay-1">
+				<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rislaniel" class="profile-pic">
+				<div>
+					<p>I'm a passionate developer who loves building beautiful, interactive, and responsive web experiences. I specialize in modern JavaScript, CSS, and creative UI/UX design. Let's make something amazing together!</p>
+				</div>
+			</div>
+		</section>
+		<section id="projects" class="section projects-section">
+			<h2 class="section-title slide-up">Projects</h2>
+			<div class="project-list">
+				<div class="project-card hover-zoom">
+					<div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');"></div>
+					<div class="project-info">
+						<h3>Modern Landing Page</h3>
+						<p>Responsive landing page with smooth scroll and animated elements.</p>
+					</div>
+				</div>
+				<div class="project-card hover-zoom" id="portfolio-website-card" style="cursor:pointer;">
+					<div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80');"></div>
+					<div class="project-info">
+						<h3>Portfolio Website</h3>
+						<p>Personal portfolio with cool transitions and interactive UI.</p>
+					</div>
+				</div>
+				<div class="project-card hover-zoom">
+					<div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80');"></div>
+					<div class="project-info">
+						<h3>Creative Blog</h3>
+						<p>Minimal blog with beautiful typography and dark mode.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="contact" class="section contact-section">
+			<h2 class="section-title slide-up">Contact</h2>
+			<form class="contact-form slide-up delay-1" id="contact-form">
+				<input type="text" placeholder="Your Name" required>
+				<input type="email" placeholder="Your Email" required>
+				<textarea placeholder="Your Message" required></textarea>
+				<button type="submit" class="btn">Send Message</button>
+				<div class="form-message" id="form-message"></div>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>&copy; 2025 Rislaniel. All rights reserved.</p>
+	</footer>
+
+	<!-- Modal for Portfolio Website image popup -->
+	<div class="modal" id="portfolio-modal">
+		<div class="modal-content">
+			<img src="Modern Minimalist CV Resume (1)/Modern Minimalist CV Resume (1)-1.png" alt="Modern Minimalist CV Resume" id="modal-img">
+			<button class="modal-close" id="modal-close" title="Close">&times;</button>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
